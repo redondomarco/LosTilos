@@ -1,0 +1,152 @@
+Nombre	Ancho	Fondo	Alto	Elevación	Visible
+Armario gris	300	620	860	0	true
+Armario gris	300	620	860	0	true
+Armario gris con fregadero	1.000	620	990	0	true
+Bidé	340	555	395	0	true
+bp ducha	1.130	2.390	2.135	0	false
+bp Inodoro	350	643	848	0	true
+bp Inodoro	350	643	848	0	true
+bp Puerta	860	639,1	2.000	0	true
+bs Bidet	340	555	395	0	true
+bs ducha	1.250	1.015	1.800	0	true
+bs Lavabo	750	590	1.720	35	true
+calefa101	50	2.770	50	2.950	true
+calefa102	50	50	500	2.950	true
+calefa103	50	1.040	50	2.950	true
+calefa104	50	50	100	2.950	true
+calefa105	50	305	50	3.000	true
+calefa106	50	50	100	2.950	true
+calefa107	50	1.600	50	2.950	true
+calefa108	50	1.290	50	2.950	true
+calefa109	50	2.840	50	2.950	true
+calefa110	50	50	500	2.950	true
+calefa111	50	1.080	50	2.950	true
+calefa112	50	50	500	2.950	true
+calefa113	660	50	50	200	true
+calefa114	375	50	50	200	true
+calefa115	200	50	50	200	true
+calefa116	50	50	1.000	200	true
+calefon solar	1.501	1.500	1.000	0	true
+camo101	50	3.660	50	0	true
+camo102	50	6.655	50	0	true
+camo103	50	9.090	50	0	true
+camo104	50	50	500	50	true
+camo201	50	50	2.950	0	true
+camo202	50	750	50	2.900	true
+camo203	50	50	3.450	2.900	true
+camo204	50	1.320	50	3.100	true
+camo205	50	2.260	50	3.200	true
+camo206	50	1.050	50	3.200	true
+camo207	50	50	2.800	3.200	true
+camo208	850	50	50	2.700	true
+cañeria100	50	50	200	1.400	true
+cañeria101	50	500	50	1.400	true
+cañeria102	54	750	50	1.400	true
+cañeria103	50	50	1.600	3.150	true
+cañeria104	50	1.515	50	150	true
+cañeria105	50	2.150	50	150	true
+cañeria106	50	2.165	50	100	true
+cañeria107	50	1.135	50	100	true
+cañeria108	50	50	200	3.250	true
+cañeria109	50	250	50	3.200	true
+cañeria110	50	250	50	3.200	true
+cañeria111	50	630	50	3.200	true
+cañeria112	50	2.220	50	3.200	true
+cañeria113	50	1.300	50	3.100	true
+cañeria114	50	120	50	600	true
+cañeria115	50	50	3.400	2.900	true
+cañeria116	900	50	50	2.900	true
+cañeria117	50	2.400	50	600	true
+cañeria118	1.800	50	50	600	true
+cañeria120	50	2.530	50	600	true
+cañeria121	50	50	1.400	600	false
+cañeria122	50	1.025	50	3.150	true
+cañeria123	50	2.230	50	3.150	true
+cañeria124	50	1.250	50	3.050	true
+cañeria125	50	2.550	50	550	true
+cañeria126	50	50	600	600	true
+cañeria127	50	2.400	50	550	true
+cañeria128	2.450	50	50	550	true
+cañeria129	50	50	600	600	true
+cañeria130	50	120	50	550	true
+cañeria131	50	50	3.400	2.900	true
+cañeria132	900	50	50	2.900	true
+cañeria133	50	50	600	1.200	true
+cañeria133	50	500	50	1.800	true
+cañeria134	50	1.222	50	1.800	true
+cañeria135	50	50	200	1.000	true
+cañeria136	50	600	50	1.000	true
+columna1	200	200	2.700	0	true
+columna2	200	240	3.000	0	true
+columna3	200	200	2.700	0	true
+columna4	200	200	2.700	0	true
+columna5	200	200	2.700	0	true
+columna6	200	200	2.700	0	true
+columna7	200	200	2.700	0	true
+deck1	1.000	4.550	100	0	false
+deck2	9.950	1.000	100	0	false
+deck3	1.000	2.700	100	0	false
+Escalera de un tramo	850	4.860	4.300	0	false
+lavadero bacha	780	600	1.100	0	false
+Lavadora	590	601	842	0	false
+losa1-paso	4.096	2.972	200	3.000	false
+losa2-garage	6.920	5.250	200	3.000	false
+losa3-armario	1.610	1.024	100	410	false
+losa5-tanque	1.850	1.275	100	1.600	true
+Marco puerta	1.685	190	3.000	0	true
+pared tanque	1.838	150	1.400	1.600	true
+Puerta abierta	850	631,7	2.000	0	true
+Puerta abierta	700	520,2	2.000	0	true
+Puerta abierta	920	683,7	2.000	0	true
+Puerta abierta	800	594,5	2.000	0	true
+Puerta abierta	850	631,7	2.000	0	true
+Puerta baño PB	720	535,1	2.000	0	true
+Puerta de garaje	2.670	15	2.100	0	true
+Puerta garaje	2.800	200	2.100	0	true
+Puerta principal	1.000	200	2.160	0	true
+Radiador1	500	110	600	12	true
+Radiador2	500	110	600	12	true
+Radiador3	500	110	600	12	true
+Radiador4 toalla	500	60	800	800	true
+Tanque Cisterna	830	830	1	0	true
+Tanque de agua	1.060	1.060	1.160	1.700	true
+techo caño L1	50	6.000	150	3.250	false
+techo caño L12	50	4.675	150	3.250	false
+techo caño L21	50	6.000	150	3.055	false
+techo caño L22	50	4.660	150	3.055	false
+techo caño L31	50	6.000	150	2.850	false
+techo caño L32	50	908	140	2.860	false
+techo caño L33	50	3.776	140	2.860	false
+techo caño L41	50	3.980	70	2.872	false
+techo caño L42	50	2.890	70	2.810	false
+techo caño L43	50	3.715	70	2.872	false
+techo caño T1	50	4.500	150	2.790	false
+techo caño T23	48	1.480	150	2.731	false
+techo caño T33	50	1.530	150	2.730	false
+techo caño T42	50	4.500	150	2.790	false
+Techo N baño	2.980	5.500	300	2.930	false
+Techo N Escalera	4.400	4.700	100	2.950	false
+Techo N hab	4.000	4.700	113,7	2.955	false
+Techo V	9.330	6.111,4	159,5	2.610	false
+Techo V Garage	3.480	5.720	153	2.250	true
+Termo 100l	460	460	1.000	2.000	true
+Ventana	640	204	1.330	640	true
+Ventana	640	204	1.330	640	true
+Ventana corredera	1.500	277,2	1.000	1.000	true
+Ventana corredera	2.000	252	2.000	0	true
+Ventana corredera	3.000	252	2.000	0	true
+Ventana corredera	1.200	189	1.050	1.050	true
+Ventana corredera	1.470	189	1.470	520	true
+Ventana corredera	1.470	189	960	1.030	true
+Ventana corredera	1.500	252	1.000	1.000	true
+Ventana corredera	1.500	252	1.000	1.000	true
+Ventana corredera	1.000	277,2	500	1.960	false
+Ventana corredera	1.000	252	500	1.960	true
+Ventana corredera	1.000	252	500	1.960	true
+Ventana corredera	1.000	277,2	500	1.000	true
+VigaL1	10.890	200	300	2.700	true
+VigaL2	3.900	200	300	2.700	true
+VigaL3	6.600	200	300	2.700	true
+VigaT1	200	4.005	300	2.700	true
+VigaT2	4.320	200	300	2.700	true
+VigaT3	3.880	200	300	2.700	true
